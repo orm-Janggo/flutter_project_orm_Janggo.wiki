@@ -8,7 +8,7 @@
 
 ## [🎨&nbsp;&nbsp;디자인](https://www.figma.com/file/8FNDA8JnueuqVuxateMCxB/Untitled?type=design&node-id=10-26&mode=design&t=YdqieWe7EctoK7PK-0)
 
-##[📱&nbsp;&nbsp;기능소개](https://github.com/orm-Janggo/flutter_project_orm_Janggo/wiki/%F0%9F%93%B1%EA%B8%B0%EB%8A%A5%EC%86%8C%EA%B0%9C)
+## [📱&nbsp;&nbsp;기능소개](https://github.com/orm-Janggo/flutter_project_orm_Janggo/wiki/%F0%9F%93%B1%EA%B8%B0%EB%8A%A5%EC%86%8C%EA%B0%9C)
 ## [📌&nbsp;&nbsp;Git_commit ,PR convention](https://github.com/orm-Janggo/flutter_project_orm_Janggo/wiki/Git-commit-&PR)
 
 
