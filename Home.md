@@ -4,7 +4,7 @@
 ## 🧑‍💻 22_이필립 [👉Git 확인하기](https://github.com/philiplee25)
 ## 🧑‍💻 32_최지원 [👉Git 확인하기](https://github.com/jiwonHub)
 
-## [📈&nbsp;장고처리 기획서](https://github.com/orm-Janggo/flutter_project_orm_Janggo/wiki/%F0%9F%93%88-%EC%9E%A5%EA%B3%A0%EC%B2%98%EB%A6%AC-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+## [📈&nbsp;&nbsp;장고처리 기획서](https://github.com/orm-Janggo/flutter_project_orm_Janggo/wiki/%F0%9F%93%88-%EC%9E%A5%EA%B3%A0%EC%B2%98%EB%A6%AC-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 ## [디자인](https://www.figma.com/file/8FNDA8JnueuqVuxateMCxB/Untitled?type=design&node-id=10-26&mode=design&t=YdqieWe7EctoK7PK-0)
 
