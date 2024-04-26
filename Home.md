@@ -4,7 +4,7 @@
 ## 🧑‍💻 22_이필립 [👉Git 확인하기](https://github.com/philiplee25)
 ## 🧑‍💻 32_최지원 [👉Git 확인하기](https://github.com/jiwonHub)
 
-
+## - [디자인](https://www.figma.com/file/8FNDA8JnueuqVuxateMCxB/Untitled?type=design&node-id=10-26&mode=design&t=YdqieWe7EctoK7PK-0)
 
 ## - [Git_commit ,PR convention](https://github.com/orm-Janggo/flutter_project_orm_Janggo/wiki/Git-commit-&PR)
 
