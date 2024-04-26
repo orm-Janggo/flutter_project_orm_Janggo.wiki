@@ -1,6 +1,6 @@
 ### Git commit
 -[ADD] 
- 파일 및 기능 추가만 <br>
+ 파일 및 기능 추가 <br>
 -[FIX] 
 버그 픽스<br>
 -[CHORE]
