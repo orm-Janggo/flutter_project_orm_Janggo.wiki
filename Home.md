@@ -1,4 +1,4 @@
-### 🤖 장고팀
+# 🤖 장고팀
 ## 🧑‍💻 06_김형민 &nbsp;[👉&nbsp; Git 확인하기](https://github.com/0titanium)
 ## 👩‍💻 10_변희선 &nbsp;[👉&nbsp; Git 확인하기](https://github.com/hee462)
 ## 🧑‍💻 22_이필립 &nbsp;[👉&nbsp; Git 확인하기](https://github.com/philiplee25)
