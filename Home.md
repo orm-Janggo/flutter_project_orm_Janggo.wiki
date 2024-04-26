@@ -1,6 +1,6 @@
 ### 🤖 장고팀
-## 🧑‍💻 6_김형민 [👉Git 확인하기](https://github.com/0titanium)
-## 👩‍💻 10_변희선 [👉Git 확인하기]()
+## 🧑‍💻 6_김형민  [👉Git 확인하기](https://github.com/0titanium)
+## 👩‍💻 10_변희선 [👉Git 확인하기](https://github.com/hee462)
 ## 🧑‍💻 22_이필립 [👉Git 확인하기](https://github.com/philiplee25)
 ## 🧑‍💻 32_최지원 [👉Git 확인하기](https://github.com/jiwonHub)
 
