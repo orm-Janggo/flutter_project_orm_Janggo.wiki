@@ -13,5 +13,3 @@
 
 
 ## [🙏&nbsp;&nbsp;그라운드 룰](https://github.com/orm-Janggo/flutter_project_orm_Janggo/wiki/%F0%9F%99%8F--%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-https://github.com/orm-Janggo/flutter_project_orm_Janggo/wiki/%F0%9F%99%8F--%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0
-https://github.com/orm-Janggo/flutter_project_orm_Janggo/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0
